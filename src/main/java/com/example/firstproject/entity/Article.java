@@ -13,7 +13,7 @@ import lombok.ToString;
 @Getter
 public class Article {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY) // DB가 id 자동 생성
+    @GeneratedValue(strategy = GenerationType.IDENTITY) // DB가 id 자동 증가시킴
     private Long id;
 
     @Column
